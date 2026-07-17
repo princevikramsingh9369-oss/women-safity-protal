@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Women Safety Portal Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+🚺 SafeHer
+</div>
+
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#sos">SOS</a></li>
+<li><a href="#location">Location</a></li>
+<li><a href="#complaint">Complaint</a></li>
+
+</ul>
+
+<button id="modeBtn">
+🌙
+</button>
+
+</nav>
+
+
+
+<!-- Hero Section -->
+
+
+<section class="hero" id="home">
+
+
+<div class="hero-text">
+
+<h1>
+Your Safety,
+Our Responsibility
+</h1>
+
+
+<p>
+A smart women safety portal providing
+instant emergency assistance, live tracking
+and complaint support.
+</p>
+
+
+<button class="main-btn">
+Get Protected
+</button>
+
+
+</div>
+
+
+<div class="hero-image">
+
+<div class="shield">
+
+<i class="fa-solid fa-shield-heart"></i>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- SOS Section -->
+
+
+<section class="section" id="sos">
+
+
+<h2>🚨 Emergency SOS</h2>
+
+
+<div class="sos-box">
+
+
+<p>
+Press the button during emergency.
+Your emergency contacts will be alerted.
+</p>
+
+
+<button class="sos-btn" onclick="activateSOS()">
+
+SOS
+
+</button>
+
+
+<div id="sosStatus"></div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- Emergency Contact -->
+
+
+<section class="section">
+
+
+<h2>
+📞 Emergency Contacts
+</h2>
+
+
+<div class="contact-panel">
+
+
+<input id="personName"
+placeholder="Contact Name">
+
+
+<input id="personPhone"
+placeholder="Mobile Number">
+
+
+<button onclick="saveContact()">
+Add Contact
+</button>
+
+
+<div id="contacts">
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- Location -->
+
+
+<section class="section" id="location">
+
+
+<h2>
+📍 Live Location Tracking
+</h2>
+
+
+
+<div class="location-card">
+
+
+<p>
+Share your current location safely.
+</p>
+
+
+<button onclick="trackLocation()">
+
+Get My Location
+
+</button>
+
+
+
+<div id="mapData">
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- Complaint Portal -->
+
+
+<section class="section" id="complaint">
+
+
+<h2>
+📝 Complaint Portal
+</h2>
+
+
+
+<div class="complaint-box">
+
+
+<select id="category">
+
+<option>
+Select Complaint Type
+</option>
+
+<option>
+Harassment
+</option>
+
+
+<option>
+Unsafe Area
+</option>
+
+
+<option>
+Other
+</option>
+
+
+</select>
+
+
+
+<textarea id="complaint"
+placeholder="Describe your problem">
+
+</textarea>
+
+
+
+<button onclick="submitComplaint()">
+
+Submit Complaint
+
+</button>
+
+
+
+<div id="complaintResult">
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Safety Tools -->
+
+
+<section class="section">
+
+
+<h2>
+🛡 Safety Tools
+</h2>
+
+
+
+<div class="tools">
+
+
+<div class="tool-card">
+
+<i class="fa-solid fa-phone"></i>
+
+<h3>
+Fake Call
+</h3>
+
+<p>
+Receive simulated emergency call.
+</p>
+
+</div>
+
+
+
+<div class="tool-card">
+
+<i class="fa-solid fa-hospital"></i>
+
+<h3>
+Nearby Help
+</h3>
+
+<p>
+Find police and hospitals.
+</p>
+
+</div>
+
+
+
+
+<div class="tool-card">
+
+<i class="fa-solid fa-lightbulb"></i>
+
+<h3>
+Safety Tips
+</h3>
+
+<p>
+Learn prevention techniques.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Safety Tips -->
+
+
+<section class="tips">
+
+
+<h2>
+Safety Guidelines
+</h2>
+
+
+<ul>
+
+<li>Always keep emergency contacts updated.</li>
+
+<li>Share live location during unsafe situations.</li>
+
+<li>Avoid isolated places at night.</li>
+
+<li>Report suspicious activities.</li>
+
+
+</ul>
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+
+<h3>
+🚺 SafeHer Women Safety Portal
+</h3>
+
+
+<p>
+Designed with HTML CSS JavaScript
+</p>
+
+
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
